@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1764196314634",
+    "filmeId": "106",
+    "clienteMatricula": "C003",
+    "dataLocacao": "2025-11-26T22:31:54.634Z",
+    "dataDevolucao": "2025-11-26T22:32:13.582Z"
+  },
+  {
+    "id": "1764202051949",
+    "filmeId": "101",
+    "clienteMatricula": "C003",
+    "dataLocacao": "2025-11-27T00:07:31.949Z",
+    "dataDevolucao": "2025-11-27T00:08:01.456Z"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "titulo": "O Poderoso Chefão",
+    "diretor": "Coppola",
+    "genero": "Drama",
+    "anoLancamento": 1972,
+    "id": "101",
+    "disponivel": true
+  },
+  {
+    "titulo": "Matrix",
+    "diretor": "Wachowski",
+    "genero": "Sci-Fi",
+    "anoLancamento": 1999,
+    "id": "102",
+    "disponivel": true
+  },
+  {
+    "titulo": "Interestelar",
+    "diretor": "Nolan",
+    "genero": "Sci-Fi",
+    "anoLancamento": 2014,
+    "id": "103",
+    "disponivel": true
+  },
+  {
+    "titulo": "O Senhor dos Anéis",
+    "diretor": "Peter Jackson",
+    "genero": "Fantasia",
+    "anoLancamento": 2001,
+    "id": "104",
+    "disponivel": true
+  },
+  {
+    "titulo": "Vingadores: Ultimato",
+    "diretor": "Russo Bros",
+    "genero": "Ação",
+    "anoLancamento": 2019,
+    "id": "105",
+    "disponivel": true
+  },
+  {
+    "titulo": "Parasita",
+    "diretor": "Bong Joon-ho",
+    "genero": "Drama",
+    "anoLancamento": 2019,
+    "id": "106",
+    "disponivel": true
+  },
+  {
+    "titulo": "Cidade de Deus",
+    "diretor": "Fernando Meirelles",
+    "genero": "Drama",
+    "anoLancamento": 2002,
+    "id": "107",
+    "disponivel": true
+  },
+  {
+    "titulo": "Toy Story",
+    "diretor": "Lasseter",
+    "genero": "Animação",
+    "anoLancamento": 1995,
+    "id": "108",
+    "disponivel": true
+  },
+  {
+    "titulo": "Coringa",
+    "diretor": "Todd Phillips",
+    "genero": "Drama",
+    "anoLancamento": 2019,
+    "id": "109",
+    "disponivel": true
+  },
+  {
+    "titulo": "Pulp Fiction",
+    "diretor": "Tarantino",
+    "genero": "Crime",
+    "anoLancamento": 1994,
+    "id": "110",
+    "disponivel": true
+  },
+  {
+    "titulo": "Teste",
+    "diretor": "Diretor",
+    "genero": "Gênero",
+    "anoLancamento": 2024,
+    "id": "1764030714045",
+    "disponivel": true
+  },
+  {
+    "titulo": "Tste",
+    "diretor": "Diretor",
+    "genero": "Gênero",
+    "anoLancamento": 2024,
+    "id": "1764030726979",
+    "disponivel": true
+  }
+]
